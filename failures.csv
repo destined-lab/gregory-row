@@ -35,3 +35,10 @@ date,market,strategy,why_failed,rule_total,buyhold_total
 2026-11-22,QQQ,meanrev,negative total return; not profitable in both halves (-10.2% / -4.9%); less return per unit of drawdown than buy and hold,-0.1457,0.5929
 2026-11-22,BTC/USD,breakout,negative total return; not profitable in both halves (-80.4% / -91.0%); less return per unit of drawdown than buy and hold,-0.9823,0.0478
 2026-11-22,DIA,turn_of_month,negative total return; not profitable in both halves (-9.7% / 3.6%); less return per unit of drawdown than buy and hold,-0.0652,1.0195
+2026-11-29,SPY,meanrev,negative total return; not profitable in both halves (-8.8% / -10.0%); less return per unit of drawdown than buy and hold,-0.1794,0.6564
+2026-11-29,QQQ,meanrev,negative total return; not profitable in both halves (-7.9% / -6.6%); less return per unit of drawdown than buy and hold,-0.1393,0.707
+2026-11-29,BTC/USD,breakout,negative total return; not profitable in both halves (-80.3% / -91.1%); less return per unit of drawdown than buy and hold,-0.9825,0.0537
+2026-11-29,GLD,trend,less return per unit of drawdown than buy and hold,0.3297,0.9995
+2026-11-29,USO,trend,negative total return; not profitable in both halves (-5.4% / -4.1%); less return per unit of drawdown than buy and hold,-0.0931,1.7808
+2026-11-29,DIA,turn_of_month,negative total return; not profitable in both halves (-9.7% / 3.6%); less return per unit of drawdown than buy and hold,-0.0652,1.1303
+2026-11-29,IWM,rsi2_pullback,not profitable in both halves (-3.4% / 11.1%); less return per unit of drawdown than buy and hold,0.0736,1.0001

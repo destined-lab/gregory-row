@@ -3,61 +3,79 @@
   "ok": false,
   "why": [
    "negative total return",
-   "not profitable in both halves (-9.8% / -9.0%)",
+   "not profitable in both halves (-8.8% / -10.0%)",
    "less return per unit of drawdown than buy and hold"
   ],
-  "asof": "2026-11-22",
-  "total": -0.1784,
+  "asof": "2026-11-29",
+  "total": -0.1794,
   "maxdd": -0.1931,
-  "bh_total": 0.5745,
+  "bh_total": 0.6564,
   "bh_maxdd": -0.2084,
-  "trades": 371,
-  "half1": -0.0976,
-  "half2": -0.0896
+  "trades": 369,
+  "half1": -0.0882,
+  "half2": -0.1001
  },
  "QQQ": {
   "ok": false,
   "why": [
    "negative total return",
-   "not profitable in both halves (-10.2% / -4.9%)",
+   "not profitable in both halves (-7.9% / -6.6%)",
    "less return per unit of drawdown than buy and hold"
   ],
-  "asof": "2026-11-22",
-  "total": -0.1457,
+  "asof": "2026-11-29",
+  "total": -0.1393,
   "maxdd": -0.1597,
-  "bh_total": 0.5929,
+  "bh_total": 0.707,
   "bh_maxdd": -0.2511,
-  "trades": 406,
-  "half1": -0.1017,
-  "half2": -0.049
+  "trades": 404,
+  "half1": -0.0785,
+  "half2": -0.066
  },
  "BTC/USD": {
   "ok": false,
   "why": [
    "negative total return",
-   "not profitable in both halves (-80.4% / -91.0%)",
+   "not profitable in both halves (-80.3% / -91.1%)",
    "less return per unit of drawdown than buy and hold"
   ],
-  "asof": "2026-11-22",
-  "total": -0.9823,
-  "maxdd": -0.9826,
-  "bh_total": 0.0478,
-  "bh_maxdd": -0.7359,
+  "asof": "2026-11-29",
+  "total": -0.9825,
+  "maxdd": -0.983,
+  "bh_total": 0.0537,
+  "bh_maxdd": -0.7336,
   "trades": 700,
-  "half1": -0.8044,
-  "half2": -0.9097
+  "half1": -0.8029,
+  "half2": -0.911
  },
  "GLD": {
   "ok": false,
   "why": [
-   "data error"
-  ]
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "asof": "2026-11-29",
+  "total": 0.3297,
+  "maxdd": -0.2899,
+  "bh_total": 0.9995,
+  "bh_maxdd": -0.3666,
+  "trades": 102,
+  "half1": 0.1224,
+  "half2": 0.1847
  },
  "USO": {
   "ok": false,
   "why": [
-   "data error"
-  ]
+   "negative total return",
+   "not profitable in both halves (-5.4% / -4.1%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "asof": "2026-11-29",
+  "total": -0.0931,
+  "maxdd": -0.6588,
+  "bh_total": 1.7808,
+  "bh_maxdd": -0.3624,
+  "trades": 174,
+  "half1": -0.0542,
+  "half2": -0.0411
  },
  "DIA": {
   "ok": false,
@@ -66,10 +84,10 @@
    "not profitable in both halves (-9.7% / 3.6%)",
    "less return per unit of drawdown than buy and hold"
   ],
-  "asof": "2026-11-22",
+  "asof": "2026-11-29",
   "total": -0.0652,
   "maxdd": -0.1295,
-  "bh_total": 1.0195,
+  "bh_total": 1.1303,
   "bh_maxdd": -0.2074,
   "trades": 73,
   "half1": -0.0973,
@@ -78,7 +96,16 @@
  "IWM": {
   "ok": false,
   "why": [
-   "data error"
-  ]
+   "not profitable in both halves (-3.4% / 11.1%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "asof": "2026-11-29",
+  "total": 0.0736,
+  "maxdd": -0.1304,
+  "bh_total": 1.0001,
+  "bh_maxdd": -0.3194,
+  "trades": 64,
+  "half1": -0.0341,
+  "half2": 0.1114
  }
 }
