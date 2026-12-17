@@ -1,0 +1,237 @@
+{
+ "GBPJPY|fib_touch_extension": {
+  "strategy": "fib_touch_extension",
+  "timeframe": "4H",
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-52.2% / -35.3%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "gate": {
+   "trades>=30": true,
+   "total>0": false,
+   "both_halves>0": false,
+   "ret/dd>=buyhold": false
+  },
+  "trades": 1172,
+  "total": -0.6907,
+  "cagr": -0.0709,
+  "maxdd": -0.7049,
+  "ratio": -0.9799,
+  "half1": -0.5217,
+  "half2": -0.3533,
+  "win_rate": 0.532,
+  "avg_trade": -0.001,
+  "exit_reasons": {
+   "ext27_then_time": 128,
+   "ext27+runner": 383,
+   "time": 223,
+   "stop": 415,
+   "ext27_then_stop": 22,
+   "open_at_end": 1
+  },
+  "years": "2011-01-02 20:00:00+00:00..2026-12-14 20:00:00+00:00",
+  "worst": [
+   {
+    "entry": "2011-03-09 16:00:00+00:00",
+    "exit": "2011-03-11 04:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2011-04-07 12:00:00+00:00",
+    "exit": "2011-04-12 00:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2011-05-31 12:00:00+00:00",
+    "exit": "2011-06-01 12:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2011-06-22 08:00:00+00:00",
+    "exit": "2011-06-23 12:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2011-07-05 16:00:00+00:00",
+    "exit": "2011-07-06 12:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-10-28 08:00:00+00:00",
+    "exit": "2026-10-29 12:00:00+00:00",
+    "ret": 0.0032,
+    "reason": "ext27+runner"
+   },
+   {
+    "entry": "2026-10-30 00:00:00+00:00",
+    "exit": "2026-11-02 08:00:00+00:00",
+    "ret": 0.0042,
+    "reason": "ext27+runner"
+   },
+   {
+    "entry": "2026-11-04 00:00:00+00:00",
+    "exit": "2026-11-09 00:00:00+00:00",
+    "ret": 0.0029,
+    "reason": "ext27_then_time"
+   },
+   {
+    "entry": "2026-11-10 16:00:00+00:00",
+    "exit": "2026-11-15 20:00:00+00:00",
+    "ret": -0.0043,
+    "reason": "time"
+   },
+   {
+    "entry": "2026-11-18 08:00:00+00:00",
+    "exit": "2026-11-20 08:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-25 04:00:00+00:00",
+    "exit": "2026-11-30 04:00:00+00:00",
+    "ret": 0.0021,
+    "reason": "time"
+   },
+   {
+    "entry": "2026-12-02 16:00:00+00:00",
+    "exit": "2026-12-07 16:00:00+00:00",
+    "ret": -0.0071,
+    "reason": "time"
+   },
+   {
+    "entry": "2026-12-10 00:00:00+00:00",
+    "exit": "2026-12-14 20:00:00+00:00",
+    "ret": -0.0086,
+    "reason": "open_at_end"
+   }
+  ],
+  "bh_total": 0.6454,
+  "bh_maxdd": -0.3578,
+  "bh_ratio": 1.804
+ },
+ "GBPJPY|fib_pullback_hybrid": {
+  "strategy": "fib_pullback_hybrid",
+  "timeframe": "5M",
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-37.5% / -33.9%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "gate": {
+   "trades>=30": true,
+   "total>0": false,
+   "both_halves>0": false,
+   "ret/dd>=buyhold": false
+  },
+  "trades": 5519,
+  "total": -0.5871,
+  "cagr": -0.054,
+  "maxdd": -0.6169,
+  "ratio": -0.9517,
+  "half1": -0.3752,
+  "half2": -0.3392,
+  "win_rate": 0.891,
+  "avg_trade": -0.0002,
+  "exit_reasons": {
+   "target": 4948,
+   "stop": 486,
+   "time": 85
+  },
+  "years": "2011-01-02 22:00:00+00:00..2026-12-14 23:55:00+00:00",
+  "worst": [
+   {
+    "entry": "2012-03-02 14:55:00+00:00",
+    "exit": "2012-03-06 09:25:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-03-21 11:50:00+00:00",
+    "exit": "2012-03-22 08:30:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-04-20 10:55:00+00:00",
+    "exit": "2012-04-23 07:35:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-12-19 12:10:00+00:00",
+    "exit": "2012-12-19 22:15:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-01-02 10:45:00+00:00",
+    "exit": "2013-01-03 12:15:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-09-01 12:45:00+00:00",
+    "exit": "2026-09-01 14:00:00+00:00",
+    "ret": 0.0003,
+    "reason": "target"
+   },
+   {
+    "entry": "2026-09-01 15:10:00+00:00",
+    "exit": "2026-09-02 13:25:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-02 14:20:00+00:00",
+    "exit": "2026-09-03 06:00:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-03 08:15:00+00:00",
+    "exit": "2026-09-04 12:50:00+00:00",
+    "ret": -0.01,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-05 02:20:00+00:00",
+    "exit": "2026-11-05 08:40:00+00:00",
+    "ret": 0.0008,
+    "reason": "target"
+   },
+   {
+    "entry": "2026-11-05 09:55:00+00:00",
+    "exit": "2026-11-05 10:25:00+00:00",
+    "ret": 0.0003,
+    "reason": "target"
+   },
+   {
+    "entry": "2026-11-05 13:15:00+00:00",
+    "exit": "2026-11-05 14:20:00+00:00",
+    "ret": 0.0008,
+    "reason": "target"
+   },
+   {
+    "entry": "2026-11-05 16:50:00+00:00",
+    "exit": "2026-11-10 16:50:00+00:00",
+    "ret": -0.0055,
+    "reason": "time"
+   }
+  ],
+  "bh_total": 0.6454,
+  "bh_maxdd": -0.3578,
+  "bh_ratio": 1.804
+ }
+}

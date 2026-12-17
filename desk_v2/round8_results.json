@@ -1,0 +1,123 @@
+{
+ "QQQ-GLD|dual_momentum_weekly_exit": {
+  "gate_type": "allocation (gate split)",
+  "ok": false,
+  "why": [
+   "max drawdown -27.8% exceeds the 20% allocation cap",
+   "CAGR/DD 0.43 below buy-and-hold's 0.50"
+  ],
+  "spells": 35,
+  "switches": 59,
+  "open_spell": false,
+  "total": 4.4379,
+  "cagr": 0.1195,
+  "maxdd": -0.2781,
+  "cagr_dd": 0.4297,
+  "half1": 0.4852,
+  "half2": 2.6614,
+  "win_rate": 0.514,
+  "avg_spell": 0.0599,
+  "exposure": 0.786,
+  "exposure_qqq": 0.5595,
+  "exposure_gld": 0.2265,
+  "exposure_cash": 0.214,
+  "years": "2011-12-14..2026-12-14",
+  "worst_spells": [
+   {
+    "entry": "2026-10-01",
+    "exit": "2026-11-09",
+    "ret": -0.1085,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2015-11-02",
+    "exit": "2016-01-11",
+    "ret": -0.0791,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2016-02-01",
+    "exit": "2016-02-08",
+    "ret": -0.0718,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2018-12-03",
+    "exit": "2018-12-10",
+    "ret": -0.0704,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2023-02-01",
+    "exit": "2023-03-01",
+    "ret": -0.0499,
+    "asset": "GLD"
+   }
+  ],
+  "last_spells": [
+   {
+    "entry": "2024-08-01",
+    "exit": "2024-11-01",
+    "ret": 0.1206,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2024-11-01",
+    "exit": "2025-01-02",
+    "ret": 0.0583,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2025-01-02",
+    "exit": "2026-05-01",
+    "ret": 0.7238,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2026-05-01",
+    "exit": "2026-08-03",
+    "ret": 0.0276,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2026-08-03",
+    "exit": "2026-08-10",
+    "ret": 0.0735,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2026-09-01",
+    "exit": "2026-09-08",
+    "ret": 0.0122,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2026-10-01",
+    "exit": "2026-11-09",
+    "ret": -0.1085,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2026-12-01",
+    "exit": "2026-12-07",
+    "ret": -0.0231,
+    "asset": "QQQ"
+   }
+  ],
+  "switches_monthly": 36,
+  "switches_weekly_exit": 23,
+  "bh_gate_against": "QQQ",
+  "qqq_bh_total": 10.5798,
+  "qqq_bh_cagr": 0.1774,
+  "qqq_bh_maxdd": -0.3562,
+  "qqq_bh_cagr_dd": 0.498,
+  "gld_bh_total": 1.196,
+  "gld_bh_cagr": 0.0538,
+  "gld_bh_maxdd": -0.4211,
+  "gld_bh_cagr_dd": 0.1278,
+  "bh_total": 10.5798,
+  "bh_cagr": 0.1774,
+  "bh_maxdd": -0.3562,
+  "bh_cagr_dd": 0.498
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "GBPJPY|fib_pullback_trend": {
+  "ok": false,
+  "why": [
+   "only 15 trades (<30)",
+   "negative total return",
+   "not profitable in both halves (1.5% / -3.4%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 15,
+  "total": -0.0195,
+  "maxdd": -0.0715,
+  "half1": 0.0153,
+  "half2": -0.0343,
+  "win_rate": 0.4,
+  "avg_trade": -0.0012,
+  "bh_total": 0.7221,
+  "bh_maxdd": -0.3565,
+  "exit_reasons": {
+   "target": 5,
+   "stop": 9,
+   "time": 1
+  },
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2014-08-12",
+    "exit": "2014-09-07",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-01-20",
+    "exit": "2015-02-03",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-02-27",
+    "exit": "2018-02-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2020-01-13",
+    "exit": "2020-01-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-06-22",
+    "exit": "2021-06-28",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2020-01-13",
+    "exit": "2020-01-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2020-02-04",
+    "exit": "2020-02-20",
+    "ret": 0.0233,
+    "reason": "target"
+   },
+   {
+    "entry": "2021-06-22",
+    "exit": "2021-06-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-07-01",
+    "exit": "2021-07-07",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-08-24",
+    "exit": "2021-09-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2022-03-01",
+    "exit": "2022-03-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-05-06",
+    "exit": "2026-06-03",
+    "ret": 0.0085,
+    "reason": "time"
+   },
+   {
+    "entry": "2026-08-12",
+    "exit": "2026-09-02",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "SPY|fib_pullback_trend": {
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-0.1% / -2.5%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 61,
+  "total": -0.026,
+  "maxdd": -0.1047,
+  "half1": -0.0006,
+  "half2": -0.0254,
+  "win_rate": 0.41,
+  "avg_trade": -0.0003,
+  "bh_total": 4.7518,
+  "bh_maxdd": -0.341,
+  "exit_reasons": {
+   "target": 25,
+   "stop": 35,
+   "time": 1
+  },
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2016-08-30",
+    "exit": "2016-09-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-04-26",
+    "exit": "2018-05-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2023-02-13",
+    "exit": "2023-02-17",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-02-25",
+    "exit": "2013-02-25",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-06-07",
+    "exit": "2013-06-12",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2024-04-24",
+    "exit": "2024-04-25",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2024-07-29",
+    "exit": "2024-07-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-09-29",
+    "exit": "2025-10-01",
+    "ret": 0.0035,
+    "reason": "target"
+   },
+   {
+    "entry": "2025-11-10",
+    "exit": "2025-11-14",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-02-19",
+    "exit": "2026-03-03",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-05-21",
+    "exit": "2026-05-26",
+    "ret": 0.0137,
+    "reason": "target"
+   },
+   {
+    "entry": "2026-06-30",
+    "exit": "2026-07-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-10",
+    "exit": "2026-11-16",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "QQQ|fib_pullback_trend": {
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (13.3% / -20.8%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 50,
+  "total": -0.1027,
+  "maxdd": -0.2301,
+  "half1": 0.1329,
+  "half2": -0.2079,
+  "win_rate": 0.26,
+  "avg_trade": -0.002,
+  "bh_total": 10.5798,
+  "bh_maxdd": -0.3562,
+  "exit_reasons": {
+   "target": 14,
+   "stop": 36
+  },
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2019-08-19",
+    "exit": "2019-08-23",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2020-09-15",
+    "exit": "2020-09-15",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-12-03",
+    "exit": "2021-12-03",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-03-17",
+    "exit": "2026-03-18",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-05",
+    "exit": "2026-11-05",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-10-20",
+    "exit": "2025-10-22",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-11-17",
+    "exit": "2025-11-17",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-02-09",
+    "exit": "2026-02-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-02-17",
+    "exit": "2026-03-03",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-03-17",
+    "exit": "2026-03-18",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-07-09",
+    "exit": "2026-07-13",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-07-22",
+    "exit": "2026-07-23",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-05",
+    "exit": "2026-11-05",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ }
+}

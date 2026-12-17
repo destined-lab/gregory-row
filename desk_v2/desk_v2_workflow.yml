@@ -1,0 +1,55 @@
+# Gregory Row desk v2 — SPY faber_weekly paper runner.
+# LANDING PATH in the repo: .github/workflows/desk-v2.yml
+# (This copy lives in desk_v2/ as the source of truth; the push that ships
+# desk_v2/ also installs this file at .github/workflows/desk-v2.yml.)
+#
+# Schedule: weekly, Friday 21:30 UTC — after the US market close in both
+# EST (close 21:00 UTC) and EDT (close 20:00 UTC) — so the Friday week-end
+# close is final when the check runs. The runner executes the decision at
+# the next session's open via Alpaca paper market orders submitted after
+# the check; see faber_weekly_runner.py for the exact rule.
+#
+# Keys: Alpaca PAPER keys only, and only as GitHub secrets. The secret names
+# are APCA_API_KEY_ID / APCA_API_SECRET_KEY; they are mapped below onto the
+# environment variable names alpaca_client.py reads (ALPACA_KEY /
+# ALPACA_SECRET). No key value ever appears in this file or the repo.
+name: desk-v2-faber-weekly
+
+on:
+  schedule:
+    - cron: "30 21 * * 5" # Friday 21:30 UTC, after US market close
+  workflow_dispatch: {} # manual trigger
+
+permissions:
+  contents: write # to commit paper_state.json + agent_log.jsonl back, like the v1 desk bot
+
+jobs:
+  faber-weekly-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pandas numpy requests
+
+      - name: Run faber_weekly check (Alpaca paper, live mode)
+        env:
+          ALPACA_KEY: ${{ secrets.APCA_API_KEY_ID }}
+          ALPACA_SECRET: ${{ secrets.APCA_API_SECRET_KEY }}
+        run: python desk_v2/faber_weekly_runner.py live
+
+      - name: Commit desk state back
+        run: |
+          git config user.name "gregory-row-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add desk_v2/paper_state.json desk_v2/agent_log.jsonl
+          if git diff --cached --quiet; then
+            echo "no state changes"
+          else
+            git commit -m "desk v2: faber_weekly check"
+            git push
+          fi

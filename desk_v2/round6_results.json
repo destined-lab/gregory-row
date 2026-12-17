@@ -1,0 +1,673 @@
+{
+ "SPY|rsi2_pullback": {
+  "gate_type": "trade (old gate)",
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-0.6% / -7.0%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 170,
+  "total": -0.0749,
+  "cagr": -0.0052,
+  "maxdd": -0.22,
+  "half1": -0.0058,
+  "half2": -0.0695,
+  "win_rate": 0.512,
+  "avg_trade": -0.0004,
+  "ratio": -0.3405,
+  "bh_ratio": 13.9349,
+  "bh_total": 4.7518,
+  "bh_cagr": 0.1237,
+  "bh_maxdd": -0.341,
+  "bh_cagr_dd": 0.3627,
+  "bh_half1": 1.3787,
+  "bh_half2": 1.4181,
+  "exit_reasons": {
+   "stop": 79,
+   "signal": 91
+  },
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2012-10-10",
+    "exit": "2012-10-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-06-24",
+    "exit": "2013-06-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-01-29",
+    "exit": "2015-02-02",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-07-24",
+    "exit": "2015-07-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-02-06",
+    "exit": "2018-02-09",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-07-30",
+    "exit": "2026-07-30",
+    "ret": 0.0067,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-02",
+    "exit": "2026-09-03",
+    "ret": 0.0131,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-11",
+    "exit": "2026-09-11",
+    "ret": -0.0016,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-10-15",
+    "exit": "2026-10-20",
+    "ret": 0.0027,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-11-02",
+    "exit": "2026-11-02",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-03",
+    "exit": "2026-11-04",
+    "ret": 0.0177,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-11-17",
+    "exit": "2026-11-17",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-18",
+    "exit": "2026-11-19",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "QQQ|rsi2_pullback": {
+  "gate_type": "trade (old gate)",
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (3.7% / -10.4%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 193,
+  "total": -0.0709,
+  "cagr": -0.0049,
+  "maxdd": -0.2103,
+  "half1": 0.0373,
+  "half2": -0.1043,
+  "win_rate": 0.425,
+  "avg_trade": -0.0003,
+  "ratio": -0.3373,
+  "bh_ratio": 29.7019,
+  "bh_total": 10.5798,
+  "bh_cagr": 0.1774,
+  "bh_maxdd": -0.3562,
+  "bh_cagr_dd": 0.498,
+  "bh_half1": 2.3416,
+  "bh_half2": 2.4654,
+  "exit_reasons": {
+   "stop": 105,
+   "signal": 88
+  },
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2013-02-22",
+    "exit": "2013-02-26",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-06-24",
+    "exit": "2013-06-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-08-21",
+    "exit": "2015-08-21",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-11-10",
+    "exit": "2015-11-13",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2019-08-02",
+    "exit": "2019-08-02",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-07-30",
+    "exit": "2026-07-30",
+    "ret": 0.012,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-08-19",
+    "exit": "2026-08-19",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-20",
+    "exit": "2026-08-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-11",
+    "exit": "2026-09-14",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-15",
+    "exit": "2026-10-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-19",
+    "exit": "2026-10-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-02",
+    "exit": "2026-11-02",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-11-03",
+    "exit": "2026-11-05",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "SPY|faber_trend": {
+  "gate_type": "allocation (gate split)",
+  "ok": false,
+  "why": [
+   "max drawdown -26.2% exceeds the 20% allocation cap",
+   "CAGR/DD 0.23 below buy-and-hold's 0.36"
+  ],
+  "spells": 12,
+  "switches": 25,
+  "open_spell": true,
+  "total": 1.4469,
+  "cagr": 0.0615,
+  "maxdd": -0.2619,
+  "cagr_dd": 0.2347,
+  "half1": 0.4653,
+  "half2": 0.6699,
+  "win_rate": 0.583,
+  "avg_spell": 0.0943,
+  "exposure": 0.8083,
+  "years": "2011-12-14..2026-12-14",
+  "worst_spells": [
+   {
+    "entry": "2018-12-03",
+    "exit": "2019-01-02",
+    "ret": -0.1233,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-04-01",
+    "exit": "2022-05-02",
+    "ret": -0.0919,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-12-01",
+    "exit": "2023-01-03",
+    "ret": -0.0606,
+    "asset": "self"
+   },
+   {
+    "entry": "2015-11-02",
+    "exit": "2016-01-04",
+    "ret": -0.0385,
+    "asset": "self"
+   },
+   {
+    "entry": "2019-03-01",
+    "exit": "2019-06-03",
+    "ret": -0.0193,
+    "asset": "self"
+   }
+  ],
+  "last_spells": [
+   {
+    "entry": "2019-03-01",
+    "exit": "2019-06-03",
+    "ret": -0.0193,
+    "asset": "self"
+   },
+   {
+    "entry": "2019-07-01",
+    "exit": "2020-03-02",
+    "ret": 0.0042,
+    "asset": "self"
+   },
+   {
+    "entry": "2020-06-01",
+    "exit": "2022-03-01",
+    "ret": 0.4314,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-04-01",
+    "exit": "2022-05-02",
+    "ret": -0.0919,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-12-01",
+    "exit": "2023-01-03",
+    "ret": -0.0606,
+    "asset": "self"
+   },
+   {
+    "entry": "2023-02-01",
+    "exit": "2023-11-01",
+    "ret": 0.0335,
+    "asset": "self"
+   },
+   {
+    "entry": "2023-12-01",
+    "exit": "2025-04-01",
+    "ret": 0.2219,
+    "asset": "self"
+   },
+   {
+    "entry": "2025-06-02",
+    "exit": "2026-04-01",
+    "ret": 0.1114,
+    "asset": "self"
+   }
+  ],
+  "bh_total": 4.7518,
+  "bh_cagr": 0.1237,
+  "bh_maxdd": -0.341,
+  "bh_cagr_dd": 0.3627,
+  "bh_half1": 1.3787,
+  "bh_half2": 1.4181
+ },
+ "QQQ|faber_trend": {
+  "gate_type": "allocation (gate split)",
+  "ok": false,
+  "why": [
+   "max drawdown -28.6% exceeds the 20% allocation cap",
+   "CAGR/DD 0.41 below buy-and-hold's 0.50"
+  ],
+  "spells": 13,
+  "switches": 26,
+  "open_spell": false,
+  "total": 4.2848,
+  "cagr": 0.1174,
+  "maxdd": -0.2856,
+  "cagr_dd": 0.411,
+  "half1": 0.8258,
+  "half2": 1.8945,
+  "win_rate": 0.462,
+  "avg_spell": 0.1658,
+  "exposure": 0.7844,
+  "years": "2011-12-14..2026-12-14",
+  "worst_spells": [
+   {
+    "entry": "2015-11-02",
+    "exit": "2016-02-01",
+    "ret": -0.0889,
+    "asset": "self"
+   },
+   {
+    "entry": "2012-10-01",
+    "exit": "2012-11-01",
+    "ret": -0.0523,
+    "asset": "self"
+   },
+   {
+    "entry": "2019-07-01",
+    "exit": "2020-04-01",
+    "ret": -0.0301,
+    "asset": "self"
+   },
+   {
+    "entry": "2016-04-01",
+    "exit": "2016-05-02",
+    "ret": -0.0245,
+    "asset": "self"
+   },
+   {
+    "entry": "2016-06-01",
+    "exit": "2016-07-01",
+    "ret": -0.0238,
+    "asset": "self"
+   }
+  ],
+  "last_spells": [
+   {
+    "entry": "2016-06-01",
+    "exit": "2016-07-01",
+    "ret": -0.0238,
+    "asset": "self"
+   },
+   {
+    "entry": "2016-08-01",
+    "exit": "2018-11-01",
+    "ret": 0.4734,
+    "asset": "self"
+   },
+   {
+    "entry": "2019-03-01",
+    "exit": "2019-06-03",
+    "ret": -0.0065,
+    "asset": "self"
+   },
+   {
+    "entry": "2019-07-01",
+    "exit": "2020-04-01",
+    "ret": -0.0301,
+    "asset": "self"
+   },
+   {
+    "entry": "2020-05-01",
+    "exit": "2022-02-01",
+    "ret": 0.6973,
+    "asset": "self"
+   },
+   {
+    "entry": "2023-02-01",
+    "exit": "2025-04-01",
+    "ret": 0.5857,
+    "asset": "self"
+   },
+   {
+    "entry": "2025-06-02",
+    "exit": "2026-04-01",
+    "ret": 0.1231,
+    "asset": "self"
+   },
+   {
+    "entry": "2026-05-01",
+    "exit": "2026-12-01",
+    "ret": -0.0126,
+    "asset": "self"
+   }
+  ],
+  "bh_total": 10.5798,
+  "bh_cagr": 0.1774,
+  "bh_maxdd": -0.3562,
+  "bh_cagr_dd": 0.498,
+  "bh_half1": 2.3416,
+  "bh_half2": 2.4654
+ },
+ "GLD|faber_trend": {
+  "gate_type": "allocation (gate split)",
+  "ok": false,
+  "why": [
+   "not profitable in both halves (-25.4% / 123.0%)",
+   "max drawdown -31.4% exceeds the 20% allocation cap",
+   "CAGR/DD 0.11 below buy-and-hold's 0.13"
+  ],
+  "spells": 15,
+  "switches": 30,
+  "open_spell": false,
+  "total": 0.6632,
+  "cagr": 0.0345,
+  "maxdd": -0.3137,
+  "cagr_dd": 0.11,
+  "half1": -0.2541,
+  "half2": 1.2297,
+  "win_rate": 0.2,
+  "avg_spell": 0.0602,
+  "exposure": 0.5667,
+  "years": "2011-12-14..2026-12-14",
+  "worst_spells": [
+   {
+    "entry": "2014-07-01",
+    "exit": "2014-10-01",
+    "ret": -0.0898,
+    "asset": "self"
+   },
+   {
+    "entry": "2021-06-01",
+    "exit": "2021-07-01",
+    "ret": -0.0687,
+    "asset": "self"
+   },
+   {
+    "entry": "2016-03-01",
+    "exit": "2016-12-01",
+    "ret": -0.0652,
+    "asset": "self"
+   },
+   {
+    "entry": "2012-10-01",
+    "exit": "2013-02-01",
+    "ret": -0.0598,
+    "asset": "self"
+   },
+   {
+    "entry": "2014-03-03",
+    "exit": "2014-04-01",
+    "ret": -0.0493,
+    "asset": "self"
+   }
+  ],
+  "last_spells": [
+   {
+    "entry": "2019-01-02",
+    "exit": "2020-12-01",
+    "ret": 0.3975,
+    "asset": "self"
+   },
+   {
+    "entry": "2021-01-04",
+    "exit": "2021-02-01",
+    "ret": -0.0392,
+    "asset": "self"
+   },
+   {
+    "entry": "2021-06-01",
+    "exit": "2021-07-01",
+    "ret": -0.0687,
+    "asset": "self"
+   },
+   {
+    "entry": "2021-08-02",
+    "exit": "2021-10-01",
+    "ret": -0.0307,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-01-03",
+    "exit": "2022-02-01",
+    "ret": -0.0027,
+    "asset": "self"
+   },
+   {
+    "entry": "2022-03-01",
+    "exit": "2022-06-01",
+    "ret": -0.0392,
+    "asset": "self"
+   },
+   {
+    "entry": "2023-01-03",
+    "exit": "2023-10-02",
+    "ret": -0.0074,
+    "asset": "self"
+   },
+   {
+    "entry": "2023-11-01",
+    "exit": "2026-07-01",
+    "ret": 1.0164,
+    "asset": "self"
+   }
+  ],
+  "bh_total": 1.196,
+  "bh_cagr": 0.0538,
+  "bh_maxdd": -0.4211,
+  "bh_cagr_dd": 0.1278,
+  "bh_half1": -0.172,
+  "bh_half2": 1.652
+ },
+ "QQQ-GLD|dual_momentum": {
+  "gate_type": "allocation (gate split)",
+  "ok": false,
+  "why": [
+   "max drawdown -29.6% exceeds the 20% allocation cap",
+   "CAGR/DD 0.44 below buy-and-hold's 0.50"
+  ],
+  "spells": 20,
+  "switches": 25,
+  "open_spell": true,
+  "total": 5.3735,
+  "cagr": 0.1314,
+  "maxdd": -0.2961,
+  "cagr_dd": 0.4439,
+  "half1": 0.8885,
+  "half2": 2.375,
+  "win_rate": 0.75,
+  "avg_spell": 0.12,
+  "exposure": 0.8746,
+  "exposure_qqq": 0.6189,
+  "exposure_gld": 0.2556,
+  "exposure_cash": 0.1254,
+  "years": "2011-12-14..2026-12-14",
+  "worst_spells": [
+   {
+    "entry": "2023-02-01",
+    "exit": "2023-03-01",
+    "ret": -0.0499,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2016-03-01",
+    "exit": "2017-02-01",
+    "ret": -0.0353,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2022-07-01",
+    "exit": "2022-08-01",
+    "ret": -0.0139,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2022-05-02",
+    "exit": "2022-06-01",
+    "ret": -0.0091,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2023-04-03",
+    "exit": "2023-06-01",
+    "ret": -0.0067,
+    "asset": "GLD"
+   }
+  ],
+  "last_spells": [
+   {
+    "entry": "2023-02-01",
+    "exit": "2023-03-01",
+    "ret": -0.0499,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2023-04-03",
+    "exit": "2023-06-01",
+    "ret": -0.0067,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2023-06-01",
+    "exit": "2024-08-01",
+    "ret": 0.3553,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2024-08-01",
+    "exit": "2024-11-01",
+    "ret": 0.1206,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2024-11-01",
+    "exit": "2025-01-02",
+    "ret": 0.0583,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2025-01-02",
+    "exit": "2026-05-01",
+    "ret": 0.7238,
+    "asset": "GLD"
+   },
+   {
+    "entry": "2026-05-01",
+    "exit": "2026-08-03",
+    "ret": 0.0276,
+    "asset": "QQQ"
+   },
+   {
+    "entry": "2026-08-03",
+    "exit": "2026-10-01",
+    "ret": 0.0309,
+    "asset": "GLD"
+   }
+  ],
+  "bh_gate_against": "QQQ",
+  "qqq_bh_total": 10.5798,
+  "qqq_bh_cagr": 0.1774,
+  "qqq_bh_maxdd": -0.3562,
+  "qqq_bh_cagr_dd": 0.498,
+  "gld_bh_total": 1.196,
+  "gld_bh_cagr": 0.0538,
+  "gld_bh_maxdd": -0.4211,
+  "gld_bh_cagr_dd": 0.1278,
+  "bh_total": 10.5798,
+  "bh_cagr": 0.1774,
+  "bh_maxdd": -0.3562,
+  "bh_cagr_dd": 0.498
+ }
+}

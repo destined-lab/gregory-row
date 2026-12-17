@@ -1,0 +1,31 @@
+{
+ "archive_note": "Pre-decision mock state from run_paper.py mock runs (Round 3 era). Preserved verbatim Dec 15, 2026 when the settled Dec 16 decisions restructured paper_state.json into the live-paper book. These are simulated mock trades, NOT live paper trades.",
+ "archived_on": "2026-12-15",
+ "original_state": {
+  "mode": "mock",
+  "asof": "2026-12-14",
+  "equity": 50.7,
+  "peak": 50.86,
+  "halted": false,
+  "open_positions": {},
+  "trades": [
+   {
+    "market": "BTC/USD",
+    "entry": "2026-08-20",
+    "exit": "2026-09-15",
+    "ret": 0.0856,
+    "reason": "signal"
+   },
+   {
+    "market": "BTC/USD",
+    "entry": "2026-09-22",
+    "exit": "2026-09-22",
+    "ret": -0.016,
+    "reason": "stop"
+   }
+  ],
+  "gate_approved": {
+   "BTC/USD": "swing_donchian"
+  }
+ }
+}

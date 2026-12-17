@@ -1,0 +1,986 @@
+{
+ "SPY|liquidity_grab": {
+  "ok": false,
+  "why": [
+   "not profitable in both halves (5.2% / -2.5%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 77,
+  "total": 0.0256,
+  "maxdd": -0.0963,
+  "half1": 0.0516,
+  "half2": -0.0247,
+  "win_rate": 0.571,
+  "avg_trade": 0.0004,
+  "bh_total": 4.7518,
+  "bh_maxdd": -0.341,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2013-06-24",
+    "exit": "2013-06-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2014-09-30",
+    "exit": "2014-10-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2016-09-13",
+    "exit": "2016-09-13",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-10-08",
+    "exit": "2018-10-10",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2019-05-10",
+    "exit": "2019-05-10",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-03-04",
+    "exit": "2026-03-06",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-03-10",
+    "exit": "2026-03-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-03-19",
+    "exit": "2026-03-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-06-10",
+    "exit": "2026-06-10",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-06-29",
+    "exit": "2026-06-29",
+    "ret": 0.0051,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-02",
+    "exit": "2026-09-03",
+    "ret": 0.0131,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-16",
+    "exit": "2026-09-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-26",
+    "exit": "2026-10-27",
+    "ret": 0.0087,
+    "reason": "signal"
+   }
+  ]
+ },
+ "SPY|swing_donchian": {
+  "ok": false,
+  "why": [
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 82,
+  "total": 0.2505,
+  "maxdd": -0.124,
+  "half1": 0.0903,
+  "half2": 0.1469,
+  "win_rate": 0.329,
+  "avg_trade": 0.003,
+  "bh_total": 4.7518,
+  "bh_maxdd": -0.341,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2012-12-19",
+    "exit": "2012-12-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2016-08-08",
+    "exit": "2016-09-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-05-11",
+    "exit": "2018-05-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-06-05",
+    "exit": "2018-06-25",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2020-02-07",
+    "exit": "2020-02-24",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-09-12",
+    "exit": "2025-10-10",
+    "ret": -0.008,
+    "reason": "signal"
+   },
+   {
+    "entry": "2025-10-27",
+    "exit": "2025-11-04",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-12-08",
+    "exit": "2025-12-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-12-26",
+    "exit": "2025-12-31",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-01-07",
+    "exit": "2026-01-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-04-14",
+    "exit": "2026-07-23",
+    "ret": 0.0724,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-08-04",
+    "exit": "2026-08-20",
+    "ret": 0.0016,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-10-07",
+    "exit": "2026-10-14",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "QQQ|liquidity_grab": {
+  "ok": false,
+  "why": [
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 75,
+  "total": 0.1221,
+  "maxdd": -0.1,
+  "half1": 0.0269,
+  "half2": 0.0927,
+  "win_rate": 0.56,
+  "avg_trade": 0.0016,
+  "bh_total": 10.5798,
+  "bh_maxdd": -0.3562,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2013-02-22",
+    "exit": "2013-02-26",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2014-10-15",
+    "exit": "2014-10-15",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-03-28",
+    "exit": "2018-03-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-07-08",
+    "exit": "2015-07-08",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2016-01-05",
+    "exit": "2016-01-05",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-11-24",
+    "exit": "2025-11-24",
+    "ret": 0.0156,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-02-18",
+    "exit": "2026-02-18",
+    "ret": 0.0051,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-03-04",
+    "exit": "2026-03-04",
+    "ret": 0.0099,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-03-10",
+    "exit": "2026-03-10",
+    "ret": -0.001,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-03-20",
+    "exit": "2026-03-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-06-10",
+    "exit": "2026-06-10",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-17",
+    "exit": "2026-09-17",
+    "ret": 0.0004,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-10-26",
+    "exit": "2026-10-27",
+    "ret": 0.0191,
+    "reason": "signal"
+   }
+  ]
+ },
+ "QQQ|swing_donchian": {
+  "ok": false,
+  "why": [
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 102,
+  "total": 0.4178,
+  "maxdd": -0.2577,
+  "half1": 0.1149,
+  "half2": 0.2717,
+  "win_rate": 0.255,
+  "avg_trade": 0.004,
+  "bh_total": 10.5798,
+  "bh_maxdd": -0.3562,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2013-01-03",
+    "exit": "2013-01-04",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-04-11",
+    "exit": "2013-04-15",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-07-12",
+    "exit": "2013-07-23",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2018-07-26",
+    "exit": "2018-07-27",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2020-08-05",
+    "exit": "2020-08-10",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-09-12",
+    "exit": "2025-10-10",
+    "ret": 0.0066,
+    "reason": "signal"
+   },
+   {
+    "entry": "2025-10-27",
+    "exit": "2025-11-05",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-12-08",
+    "exit": "2025-12-11",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-01-28",
+    "exit": "2026-01-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-04-13",
+    "exit": "2026-06-05",
+    "ret": 0.1558,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-08-14",
+    "exit": "2026-08-18",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-22",
+    "exit": "2026-09-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-05",
+    "exit": "2026-10-13",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "DIA|liquidity_grab": {
+  "ok": false,
+  "why": [
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 75,
+  "total": 0.0762,
+  "maxdd": -0.0946,
+  "half1": 0.0679,
+  "half2": 0.0077,
+  "win_rate": 0.573,
+  "avg_trade": 0.001,
+  "bh_total": 3.1135,
+  "bh_maxdd": -0.3706,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2012-10-23",
+    "exit": "2012-10-25",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-03-04",
+    "exit": "2025-03-04",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2014-12-11",
+    "exit": "2014-12-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-01-30",
+    "exit": "2015-01-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2016-09-13",
+    "exit": "2016-09-14",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-03-03",
+    "exit": "2026-03-06",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-03-10",
+    "exit": "2026-03-11",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-07-24",
+    "exit": "2026-07-27",
+    "ret": 0.0067,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-02",
+    "exit": "2026-09-03",
+    "ret": 0.013,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-16",
+    "exit": "2026-09-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-25",
+    "exit": "2026-09-25",
+    "ret": 0.0058,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-10-02",
+    "exit": "2026-10-02",
+    "ret": -0.0038,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-11-09",
+    "exit": "2026-11-09",
+    "ret": 0.0082,
+    "reason": "signal"
+   }
+  ]
+ },
+ "IWM|liquidity_grab": {
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-9.5% / -11.5%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 86,
+  "total": -0.1995,
+  "maxdd": -0.1995,
+  "half1": -0.0953,
+  "half2": -0.1153,
+  "win_rate": 0.419,
+  "avg_trade": -0.0025,
+  "bh_total": 2.6886,
+  "bh_maxdd": -0.4226,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2019-05-10",
+    "exit": "2019-05-10",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-10-11",
+    "exit": "2012-10-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-10-22",
+    "exit": "2012-10-23",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-10-24",
+    "exit": "2012-10-25",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-04-18",
+    "exit": "2013-04-18",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-07-24",
+    "exit": "2026-07-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-03",
+    "exit": "2026-08-03",
+    "ret": 0.0103,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-15",
+    "exit": "2026-09-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-25",
+    "exit": "2026-09-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-29",
+    "exit": "2026-09-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-30",
+    "exit": "2026-10-01",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-02",
+    "exit": "2026-10-02",
+    "ret": -0.0039,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-10-09",
+    "exit": "2026-10-14",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "IWM|swing_donchian": {
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-15.2% / -26.3%)",
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 103,
+  "total": -0.3748,
+  "maxdd": -0.4071,
+  "half1": -0.1522,
+  "half2": -0.2626,
+  "win_rate": 0.136,
+  "avg_trade": -0.0044,
+  "bh_total": 2.6886,
+  "bh_maxdd": -0.4226,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2016-05-31",
+    "exit": "2016-06-14",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-06-12",
+    "exit": "2017-06-15",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2019-04-08",
+    "exit": "2019-04-09",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2019-04-30",
+    "exit": "2019-04-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2019-10-29",
+    "exit": "2019-10-31",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-01-09",
+    "exit": "2026-02-05",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-04-09",
+    "exit": "2026-05-18",
+    "ret": 0.0654,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-05-27",
+    "exit": "2026-05-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-05-29",
+    "exit": "2026-05-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-06-15",
+    "exit": "2026-06-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-06-23",
+    "exit": "2026-07-23",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-05",
+    "exit": "2026-08-06",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-14",
+    "exit": "2026-08-18",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "GLD|swing_donchian": {
+  "ok": false,
+  "why": [
+   "less return per unit of drawdown than buy and hold"
+  ],
+  "trades": 63,
+  "total": 0.4325,
+  "maxdd": -0.1813,
+  "half1": 0.1111,
+  "half2": 0.2892,
+  "win_rate": 0.238,
+  "avg_trade": 0.0064,
+  "bh_total": 1.196,
+  "bh_maxdd": -0.4211,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2021-05-18",
+    "exit": "2021-06-14",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-12-31",
+    "exit": "2022-01-03",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2023-07-19",
+    "exit": "2023-07-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2012-11-26",
+    "exit": "2012-11-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2015-10-15",
+    "exit": "2015-10-19",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-06-16",
+    "exit": "2025-06-16",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-07-22",
+    "exit": "2025-07-24",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-08-29",
+    "exit": "2025-10-27",
+    "ret": 0.1651,
+    "reason": "signal"
+   },
+   {
+    "entry": "2025-12-02",
+    "exit": "2025-12-02",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-12-12",
+    "exit": "2025-12-12",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-12-15",
+    "exit": "2026-03-18",
+    "ret": 0.1171,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-04-20",
+    "exit": "2026-04-21",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-20",
+    "exit": "2026-08-31",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "USO|swing_donchian": {
+  "ok": false,
+  "why": [
+   "negative total return",
+   "not profitable in both halves (-18.0% / 13.0%)"
+  ],
+  "trades": 88,
+  "total": -0.0727,
+  "maxdd": -0.308,
+  "half1": -0.1796,
+  "half2": 0.1302,
+  "win_rate": 0.148,
+  "avg_trade": -0.0003,
+  "bh_total": -0.5576,
+  "bh_maxdd": -0.9493,
+  "years": "2011-12-14..2026-12-14",
+  "worst": [
+   {
+    "entry": "2013-01-18",
+    "exit": "2013-02-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2013-08-28",
+    "exit": "2013-08-29",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2016-08-18",
+    "exit": "2016-08-22",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-09-26",
+    "exit": "2017-09-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2021-09-16",
+    "exit": "2021-09-16",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2026-03-31",
+    "exit": "2026-03-31",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-04-06",
+    "exit": "2026-04-06",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-04-30",
+    "exit": "2026-04-30",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-07-20",
+    "exit": "2026-07-28",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-02",
+    "exit": "2026-09-04",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-09-09",
+    "exit": "2026-09-21",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-19",
+    "exit": "2026-10-20",
+    "ret": -0.011,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-10-26",
+    "exit": "2026-10-26",
+    "ret": -0.011,
+    "reason": "stop"
+   }
+  ]
+ },
+ "BTC/USD|swing_donchian": {
+  "ok": true,
+  "why": [],
+  "trades": 97,
+  "total": 69.8183,
+  "maxdd": -0.3315,
+  "half1": 46.4925,
+  "half2": 0.4911,
+  "win_rate": 0.186,
+  "avg_trade": 0.0749,
+  "bh_total": 100.8389,
+  "bh_maxdd": -0.834,
+  "years": "2014-09-17..2026-12-14",
+  "worst": [
+   {
+    "entry": "2017-04-12",
+    "exit": "2017-04-13",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-08-06",
+    "exit": "2017-08-06",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-08-08",
+    "exit": "2017-08-09",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-08-30",
+    "exit": "2017-08-30",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2017-09-01",
+    "exit": "2017-09-02",
+    "ret": -0.016,
+    "reason": "stop"
+   }
+  ],
+  "last_trades": [
+   {
+    "entry": "2025-05-19",
+    "exit": "2025-05-19",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-05-22",
+    "exit": "2025-05-23",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-07-10",
+    "exit": "2025-08-01",
+    "ret": 0.0119,
+    "reason": "signal"
+   },
+   {
+    "entry": "2025-08-14",
+    "exit": "2025-08-14",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-09-17",
+    "exit": "2025-09-17",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2025-10-02",
+    "exit": "2025-10-10",
+    "ret": -0.016,
+    "reason": "stop"
+   },
+   {
+    "entry": "2026-08-20",
+    "exit": "2026-09-15",
+    "ret": 0.0856,
+    "reason": "signal"
+   },
+   {
+    "entry": "2026-09-22",
+    "exit": "2026-09-22",
+    "ret": -0.016,
+    "reason": "stop"
+   }
+  ]
+ }
+}

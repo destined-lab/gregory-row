@@ -1,0 +1,64 @@
+{
+ "asof": "2026-12-11",
+ "benched": {
+  "BTC/USD": {
+   "note": "Passed the Round 3 gate (+6,982%, 97 trades) but BENCHED by Destin's settled Dec 15, 2026 decisions \u2014 not approved for live paper. Bench reason: fragile pass (+4,649% first half vs +49% second half, 19% win rate, -33% max drawdown in backtest). One clean SPY faber_weekly proof first.",
+   "round3_gate_pass": true,
+   "status": "benched",
+   "strategy": "swing_donchian"
+  }
+ },
+ "book": {
+  "currency_note": "virtual paper book in USD; Alpaca paper account balance is NOT the book \u2014 position sizing is computed off this $50 book",
+  "total": 50.0
+ },
+ "brake": {
+  "alert_flag": false,
+  "allocation_behavior": "pause_new_entries_and_alert",
+  "forced_exit": false,
+  "note": "Settled Dec 15, 2026: for allocation strategies the -10% brake pauses new entries and raises the alert flag; it NEVER force-exits an open allocation position. Trade cards (none live) keep the hard halt.",
+  "scope": "desk book vs its peak",
+  "threshold_pct": -0.1
+ },
+ "current_signal": "cash",
+ "decisions_applied": "2026-12-15",
+ "desk": {
+  "cash": 25.0,
+  "equity": 25.0,
+  "market": "SPY",
+  "open_position": null,
+  "peak": 25.0,
+  "sizing": "100% of desk cash, one position max (allocation sizing, settled Dec 15, 2026)",
+  "strategy": "faber_weekly"
+ },
+ "gate_approved": {
+  "SPY": "faber_weekly"
+ },
+ "hold": {
+  "allocation": 25.0,
+  "legs": [
+   "VOO",
+   "QQQM",
+   "IAU",
+   "BNO",
+   "ETH/USD"
+  ],
+  "note": "Tracked separately from desk cash. Legs unchanged from the original repo hold.json (placed 2026-10-21, $10 notional each in the v1 book); the v2 virtual-book allocation for The Hold is $25."
+ },
+ "last_check": {
+  "date": "2026-12-11",
+  "mode": "mock",
+  "action": "no_trade",
+  "spy_close": 705.29,
+  "trend_line": 732.36,
+  "signal": "cash"
+ },
+ "live_status": "awaiting_keys",
+ "mock_archive": {
+  "file": "paper_state_mock_archive.json",
+  "note": "Pre-decision mock state (run_paper.py, Round 3 era, equity $50.70, 2 mock BTC/USD trades) preserved verbatim in paper_state_mock_archive.json. Mock trades are NOT live paper trades and do not count toward the 30 logged paper days."
+ },
+ "mode": "mock",
+ "state_manager": "faber_weekly_runner.py",
+ "trades": []
+}
