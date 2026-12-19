@@ -239,7 +239,7 @@ def live():
     acct = broker.account()
     rows = broker.daily_bars(SYMBOL, "2023-01-01T00:00:00Z")
     df = pd.DataFrame(rows)
-    df.index = pd.to_datetime(df["t"], utc=True).tz_convert("America/New_York").normalize().tz_localize(None)
+    df.index = pd.DatetimeIndex(pd.to_datetime(df["t"], utc=True)).tz_convert("America/New_York").normalize().tz_localize(None)
     df = df[["o", "h", "l", "c"]].rename(columns=dict(o="open", h="high", l="low", c="close")).sort_index()
     df = df[~df.index.duplicated(keep="last")]
     check = latest_check(df)
