@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11",
+ "asof": "2026-12-18",
  "benched": {
   "BTC/USD": {
    "note": "Passed the Round 3 gate (+6,982%, 97 trades) but BENCHED by Destin's settled Dec 15, 2026 decisions \u2014 not approved for live paper. Bench reason: fragile pass (+4,649% first half vs +49% second half, 19% win rate, -33% max drawdown in backtest). One clean SPY faber_weekly proof first.",
@@ -46,11 +46,11 @@
   "note": "Tracked separately from desk cash. Legs unchanged from the original repo hold.json (placed 2026-10-21, $10 notional each in the v1 book); the v2 virtual-book allocation for The Hold is $25."
  },
  "last_check": {
-  "date": "2026-12-11",
-  "mode": "mock",
+  "date": "2026-12-18",
+  "mode": "live",
   "action": "no_trade",
-  "spy_close": 705.29,
-  "trend_line": 732.36,
+  "spy_close": 727.31,
+  "trend_line": 727.62,
   "signal": "cash"
  },
  "live_status": "awaiting_keys",
