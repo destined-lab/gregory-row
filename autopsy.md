@@ -1,6 +1,6 @@
 # Autopsy of failed ideas
 
-## BTC/USD (breakout): negative total return; not profitable in both halves (-80.7% / -90.8%); less return per unit of drawdown than buy and hold
+## BTC/USD (breakout): negative total return; not profitable in both halves (-80.8% / -90.6%); less return per unit of drawdown than buy and hold
 Worst 5 trades:
 - in 2023-02-06 07:00 out 2023-02-06 11:00  -1.68%  (stop)
 - in 2025-06-03 15:00 out 2025-06-03 17:00  -1.34%  (stop)
