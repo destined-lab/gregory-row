@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-22",
  "benched": {
   "BTC/USD": {
    "note": "Passed the Round 3 gate (+6,982%, 97 trades) but BENCHED by Destin's settled Dec 15, 2026 decisions \u2014 not approved for live paper. Bench reason: fragile pass (+4,649% first half vs +49% second half, 19% win rate, -33% max drawdown in backtest). One clean SPY faber_weekly proof first.",
@@ -9,8 +9,8 @@
   }
  },
  "book": {
-  "currency_note": "virtual paper book in USD; Alpaca paper account balance is NOT the book \u2014 position sizing is computed off this $50 book",
-  "total": 50.0
+  "currency_note": "virtual paper book in USD; Alpaca paper account balance is NOT the book. Position sizing is computed off this $2,500 book (rebased Dec 22, 2026 by Destin's decision: the live starting capital, plug and play). The original $50 book ($25 desk / $25 Hold) was the first micro test, closed at the rebase; its history stays in the log.",
+  "total": 2500.0
  },
  "brake": {
   "alert_flag": false,
@@ -23,11 +23,11 @@
  "current_signal": "cash",
  "decisions_applied": "2026-12-15",
  "desk": {
-  "cash": 25.0,
-  "equity": 25.0,
+  "cash": 2500.0,
+  "equity": 2500.0,
   "market": "SPY",
   "open_position": null,
-  "peak": 25.0,
+  "peak": 2500.0,
   "sizing": "100% of desk cash, one position max (allocation sizing, settled Dec 15, 2026)",
   "strategy": "faber_weekly"
  },
@@ -53,12 +53,22 @@
   "trend_line": 727.62,
   "signal": "cash"
  },
- "live_status": "awaiting_keys",
+ "live_status": "live",
  "mock_archive": {
   "file": "paper_state_mock_archive.json",
   "note": "Pre-decision mock state (run_paper.py, Round 3 era, equity $50.70, 2 mock BTC/USD trades) preserved verbatim in paper_state_mock_archive.json. Mock trades are NOT live paper trades and do not count toward the 30 logged paper days."
  },
  "mode": "mock",
  "state_manager": "faber_weekly_runner.py",
- "trades": []
+ "trades": [],
+ "rebase": {
+  "date": "2026-12-22",
+  "from_book_total": 50.0,
+  "to_book_total": 2500.0,
+  "desk_cash_from": 25.0,
+  "desk_cash_to": 2500.0,
+  "by": "Destin's decision, Dec 22, 2026",
+  "note": "Paper desk rebased to the real starting capital so live day one is plug and play. The Hold stays separate as the benchmark book ($25 stake, tracked value $40.81 at last check), unchanged, and is not part of the $2,500. Strategies, gate, and risk percentages unchanged; only the capital base moved.",
+  "history_preserved": "paper_state_pre_rebase_dec22.json holds the pre-rebase repo state verbatim; the $50 era stays in agent_log.jsonl, labeled the first micro test."
+ }
 }
